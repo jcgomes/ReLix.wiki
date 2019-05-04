@@ -1,4 +1,4 @@
-# REQUISITOS DO SISTEMA
+# Requisitos do sistema
 Para instalar e utilizar o sistema normalmente recomenda-se que o computador onde ele será instalado, atenda no mínimo aos seguintes requisitos:
 
 * Processador i3;
